@@ -1,0 +1,9 @@
+{
+  "name": "TexTrackPro",
+  "description": "Complete End-to-End Textile Ecosystem Solution (Procurement -> Retail -> Customer). A digital transformation platform integrating AI & IoT for the textile industry.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
